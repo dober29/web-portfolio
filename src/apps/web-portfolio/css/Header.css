@@ -1,0 +1,4 @@
+.navbar-dark, .navbar[data-bs-theme=dark] {
+  --bs-navbar-color: var(--bs-primary);
+  --bs-navbar-brand-color: var(--bs-primary);
+}

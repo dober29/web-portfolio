@@ -1,11 +1,12 @@
-.WebPortfolio .Card .Logo {
-  height: 14rem;
-}
-
-.WebPortfolio .Card .Logo>img {
-  max-width: 12rem;
+.WebPortfolio .Card > *:first-child {
+  border: 2px #212121 solid;
+  border-radius: 8px;
 }
 
 .WebPortfolio .Card > div:first-child {
-  min-height: 340px;
+  min-height: 10em;
+}
+
+.WebPortfolio .Card .Starred {
+  color: #FFEB3B;
 }

@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 
+import '../css/Header.css';
+
 const Header = () => {
   const headerRef = useRef();
 
@@ -7,11 +9,11 @@ const Header = () => {
     const headerElem = headerRef.current;
     const hash = document.location.hash;
 
-    if (hash.endsWith('/apps')) {
+    if (hash.endsWith('/projects')) {
       headerElem.children[0].firstChild.className = 'nav-link active';
-    } else if (hash.endsWith('/games')) {
-      headerElem.children[1].firstChild.className = 'nav-link active';
     } else if (hash.endsWith('/blog')) {
+      headerElem.children[1].firstChild.className = 'nav-link active';
+    } else if (hash.endsWith('/contactme')) {
       headerElem.children[2].firstChild.className = 'nav-link active';
     }
   }, []);
@@ -25,16 +27,16 @@ const Header = () => {
       <div className='offcanvas-body'>
         <ul className='navbar-nav'>
           <li className='nav-item'>
-            <a className='nav-link fs-5' href='/'>home</a>
+            <a className='nav-link fs-4' href='#'>home</a>
           </li>
           <li className='nav-item'>
-            <a className='nav-link fs-5' href='/#/apps'>apps & tools</a>
-          </li>
-          <li className='nav-item'>
-            <a className='nav-link fs-5' href='/#/games'>games</a>
+            <a className='nav-link fs-5' href='/#/projects'>projects</a>
           </li>
           <li className='nav-item'>
             <a className='nav-link fs-5' href='/#/blog'>blog</a>
+          </li>
+          <li className='nav-item'>
+            <a className='nav-link fs-5' href='/#/contactme'>contact.me</a>
           </li>
         </ul>
       </div>
@@ -42,7 +44,7 @@ const Header = () => {
     <nav key={1} className='navbar navbar-expand-lg fixed-top' data-bs-theme='dark'>
       <div className='container-fluid w-auto'>
         <div className='d-flex flex-row align-items-center'>
-          <a className='nav-link' href='/#'>
+          <a className='nav-link' href='#'>
             <span className='navbar-brand'>dmytro.terekhov</span>
           </a>
           <button className='navbar-toggler' type='button' data-bs-toggle='offcanvas' data-bs-target='#WebPortfolioOffcanvas' aria-controls='WebPortfolioOffcanvas' aria-label='Toggle navigation'>
@@ -52,13 +54,13 @@ const Header = () => {
         <div className='collapse navbar-collapse'>
           <ul ref={headerRef} className='navbar-nav me-auto mb-2 mb-lg-0'>
             <li className='nav-item'>
-              <a className='nav-link' href='/#/apps'>apps & tools</a>
-            </li>
-            <li className='nav-item'>
-              <a className='nav-link' href='/#/games'>games</a>
+              <a className='nav-link' href='/#/projects'>projects</a>
             </li>
             <li className='nav-item'>
               <a className='nav-link' href='/#/blog'>blog</a>
+            </li>
+            <li className='nav-item'>
+              <a className='nav-link' href='/#/contactme'>contact.me</a>
             </li>
           </ul>
         </div>

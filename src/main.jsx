@@ -6,16 +6,14 @@ import 'bootstrap/dist/js/bootstrap.min.js';
 import 'bootstrap-icons/font/bootstrap-icons.min.css';
 import 'bootstrap-icons/font/fonts/bootstrap-icons.woff';
 
-import Container from './Container';
-import NotFound404 from './NotFound404';
+import NotFound404 from './NotFound404.jsx';
 
-import WebPortfolio from './apps/web-portfolio/components/WebPortfolio';
-import Apps from './apps/web-portfolio/components/Apps';
-import Games from './apps/web-portfolio/components/Games';
-import { usePreload as useWebPortfolioPreload } from './apps/web-portfolio/components/preload';
+import Blog         from './apps/web-portfolio/components/Blog.jsx';
+import ContactForm  from './apps/web-portfolio/components/ContactForm.jsx';
+import Projects     from './apps/web-portfolio/components/Projects.jsx';
+import WebPortfolio from './apps/web-portfolio/components/WebPortfolio.jsx';
 
-import PixelCircle from './apps/pixel-circle/components/PixelCircle';
-import { usePreload as usePixelCirclePreload } from './apps/pixel-circle/components/preload';
+import PixelCircle from './apps/pixel-circle/components/PixelCircle.jsx';
 
 const router = createHashRouter([
   {
@@ -24,29 +22,34 @@ const router = createHashRouter([
     children: [
       {
         path: '/',
-        element: <Container usePreload={useWebPortfolioPreload} component={<WebPortfolio />} />
+        children: [
+          {
+            path: '/',
+            element: <WebPortfolio />,
+          },
+          {
+            path: '/projects',
+            element: <Projects />,
+          },
+          {
+            path: '/blog',
+            element: <Blog />,
+          },
+          {
+            path: '/contactme',
+            element: <ContactForm />,
+          },
+        ],
       },
       {
-        path: '/apps',
-        element: <Container usePreload={useWebPortfolioPreload} component={<Apps />} />
-      },
-      {
-        path: '/games',
-        element: <Container usePreload={useWebPortfolioPreload} component={<Games />} />
-      },
-      {
-        path: '/apps/pixel-circle',
-        element: <Container usePreload={usePixelCirclePreload} component={<PixelCircle />} />
+        path: '/pixel-circle',
+        element: <PixelCircle />
       }
     ]
   }
 ]);
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-
-root.render(
-  <RouterProvider router={router} />
-);
+ReactDOM.createRoot(document.getElementById('root')).render(<RouterProvider router={router} />);
 
 (function(url) {
   if (window.location.hash === '#/apps/pixel-circle') {
@@ -81,4 +84,4 @@ root.render(
   };
   img.crossOrigin='anonymous';
   img.src = url;
-})('https://i.giphy.com/Mykt45IfyC6qc.webp');
+})('https://i.giphy.com/LPFNd1AJBoYcVUExmE.webp');

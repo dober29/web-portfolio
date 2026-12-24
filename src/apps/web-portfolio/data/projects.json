@@ -1,0 +1,60 @@
+[
+  {
+    "key": "renpy-cracken",
+    "title": "Ren'Py Cracken",
+    "starred": true,
+    "description": "Ren'Py Cracken is a Python project that can reconstruct your .rpyc\\.rpa files to its (mostly) original form.",
+    "links": [
+      {
+        "type": "latest",
+        "url": "https://github.com/dober29/renpy-cracken/releases/latest"
+      },
+      {
+        "type": "github",
+        "url": "https://github.com/dober29/renpy-cracken"
+      }
+    ]
+  },
+  {
+    "key": "pixel-circle",
+    "title": "Pixel Circle",
+    "starred": true,
+    "description": "A tool that lets you create a pixelated circle of desired sizes.",
+    "links": [
+      {
+        "type": "link",
+        "url": "#/pixel-circle"
+      },
+      {
+        "type": "github",
+        "url": "https://github.com/dober29/pixel-circle"
+      }
+    ]
+  },
+  {
+    "key": "ariadne",
+    "title": "Ariadne",
+    "description": "Ariadne is a Java project that can build a visible process diagram from Python or Ren'Py files.",
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/dober29/ariadne"
+      }
+    ]
+  },
+  {
+    "key": "pyjssocket",
+    "title": "PyJSSocket",
+    "description": "A simple project that allows you to make a connection between your JavaScript and Python scripts using WebSockets.",
+    "links": [
+      {
+        "type": "pypi",
+        "url": "https://pypi.org/project/pyjssocket/"
+      },
+      {
+        "type": "github",
+        "url": "https://github.com/dober29/pyjssocket"
+      }
+    ]
+  }
+]
