@@ -26,7 +26,7 @@ jobs:
           mv .git/** ./predeploy/.git/
           cd predeploy
           git checkout gh-pages
-          cp -rf ../build/** ./
+          cp -rf ../dist/** ./
           git add .
           git config user.name "${{github.actor}}"
           git config user.email "${{github.actor_id}}+${{github.actor}}@users.noreply.github.com"
